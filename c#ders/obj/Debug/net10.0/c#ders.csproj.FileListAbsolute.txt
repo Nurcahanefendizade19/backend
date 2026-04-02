@@ -1,0 +1,14 @@
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\bin\Debug\net10.0\c#ders.exe
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\bin\Debug\net10.0\c#ders.deps.json
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\bin\Debug\net10.0\c#ders.runtimeconfig.json
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\bin\Debug\net10.0\c#ders.dll
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\bin\Debug\net10.0\c#ders.pdb
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\c#ders.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\c#ders.AssemblyInfoInputs.cache
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\c#ders.AssemblyInfo.cs
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\c#ders.csproj.CoreCompileInputs.cache
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\c#ders.dll
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\refint\c#ders.dll
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\c#ders.pdb
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\c#ders.genruntimeconfig.cache
+C:\Users\Nunu\Documents\Visual Studio 18\Templates\ProjectTemplates\C#\c#ders\obj\Debug\net10.0\ref\c#ders.dll
